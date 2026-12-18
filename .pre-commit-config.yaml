@@ -12,7 +12,8 @@ exclude: |
       ^resources/blacklistbed|
       ^resources/cCREs|
       ^resources/spikein|
-      ^resources/tss_bed
+      ^resources/tss_bed|
+      ^tests/data/
    )
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
@@ -31,7 +32,7 @@ repos:
         args: ["-I", ".github/WORDLIST.txt"]
   # Python formatting
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.6
+    rev: v0.17.7
     hooks:
       - id: ruff-check
         args: [--fix]
